@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>website to store bookmarks</title>
+    <style>
+        .container{
+            display: flex;
+            flex-direction: column;
+        }
+    </style>
+</head>
+<body>
+    
+    <button class="btn">CLICK TO ADD BOOKMARK</button>
+
+    <div class="container"></div>
+
+
+    <script>
+        let input = document.getElementsByClassName("btn")[0];
+
+        input.addEventListener("click", function () {
+
+        let userlink = prompt("pleade add link of your fvt website");
+
+        if (userlink){
+            let a = document.createElement("a");
+            a.href = userlink;
+            a.textContent = userlink;
+            a.target = "_blank";
+
+        document.getElementsByClassName("container")[0].appendChild(a);
+        }
+        });
+    </script>
+</body>
+</html>
